@@ -26,7 +26,7 @@
       <br/>
       <img src="assets/separator.svg" width="340" alt=""/>
       <br/>
-      <img src="assets/sona.png" height="365" alt="sona"/>
+      <img src="assets/chibi_nekoraru_alas.png" height="365" alt="sona"/>
       <br/>
       <img src="assets/fortune.svg" width="370" alt="fortune"/>
     </td>
